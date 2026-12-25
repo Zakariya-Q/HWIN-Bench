@@ -52,7 +52,7 @@ PO4mgL,HWIN-VAR-010,Phosphate Phosphorus,WQP_2023,PO4mgL,Concatenated
 phosphate_P,HWIN-VAR-010,Phosphate Phosphorus,NEON_AQUATIC,phosphate_P,Underscale
 PO4-P,HWIN-VAR-010,Phosphate Phosphorus,GLORIA,PO4-P,Hyphenated
 PO4P,HWIN-VAR-010,Phosphate Phosphorus,QUADICA,PO4P,No separator
-TP,HWIN-VAR-010,Phosphate Phosphorus,GRQA_v1.4,TP,GRQA parameter code
+TP,HWIN-VAR-050,Total Phosphorus,GRQA_v1.4,TP,GRQA parameter code
 DOP,HWIN-VAR-010,Phosphate Phosphorus,GRQA_v1.4,DOP,GRQA parameter code
 Chla,HWIN-VAR-011,Chlorophyll-a,GEMS_Water,Chlorophyll a,Standard abbreviation
 Chlorophylla,HWIN-VAR-011,Chlorophyll-a,WQP_2023,Chlorophyll a,Spelled out
@@ -100,8 +100,8 @@ Ammonia and ammonium,HWIN-VAR-009,Ammonium Nitrogen,WQP,Ammonia and ammonium,WQP
 Orthophosphate,HWIN-VAR-010,Phosphate Phosphorus,WQP,Orthophosphate,WQP standard
 Orthophosphate as PO4,HWIN-VAR-010,Phosphate Phosphorus,WQP,Orthophosphate as PO4,WQP as PO4
 Phosphate-phosphorus,HWIN-VAR-010,Phosphate Phosphorus,WQP,Phosphate-phosphorus,WQP as P
-Phosphorus,HWIN-VAR-010,Phosphate Phosphorus,WQP,Phosphorus,WQP total P
-"Total Phosphorus, mixed forms",HWIN-VAR-010,Phosphate Phosphorus,WQP,"Total Phosphorus, mixed forms",WQP total P
+Phosphorus,HWIN-VAR-050,Total Phosphorus,WQP,Phosphorus,WQP total P
+"Total Phosphorus, mixed forms",HWIN-VAR-050,Total Phosphorus,WQP,"Total Phosphorus, mixed forms",WQP total P
 Chlorophyll a,HWIN-VAR-011,Chlorophyll-a,WQP,Chlorophyll a,WQP standard
 Fecal Coliform,HWIN-VAR-012,Fecal Coliforms,WQP,Fecal Coliform,WQP standard
 Escherichia coli,HWIN-VAR-012,Fecal Coliforms,WQP,Escherichia coli,WQP E. coli
@@ -211,11 +211,11 @@ TKN,HWIN-VAR-027,Total Kjeldahl Nitrogen,STORET,TKN,GRQA alias
 DKN,HWIN-VAR-032,Dissolved Kjeldahl Nitrogen,STORET,DKN,GRQA alias
 TOTAL_N_MG_L,HWIN-VAR-028,Total Nitrogen,STORET,00625,Total nitrogen (via Kjeldahl)
 TN,HWIN-VAR-028,Total Nitrogen,STORET,TN,GRQA alias
-TOT_P_PO4_MG_L,HWIN-VAR-035,Total Dissolved Phosphorus,STORET,00650,Phosphate total as PO4
+TOT_P_PO4_MG_L,HWIN-VAR-010,Phosphate Phosphorus,STORET,00650,Phosphate total as PO4
 ORTHOPO4_PO4_MG_L,HWIN-VAR-034,Dissolved Inorganic Phosphorus,STORET,00660,Orthophosphate as PO4
-PHOS_WTR_TOT_REC_UG_L,HWIN-VAR-035,Total Dissolved Phosphorus,STORET,00662,Phosphorus total recoverable
-PHOS_TOT_MG_L_P,HWIN-VAR-035,Total Dissolved Phosphorus,STORET,00665,Phosphorus total as P
-TP,HWIN-VAR-035,Total Dissolved Phosphorus,STORET,TP,GRQA alias
+PHOS_WTR_TOT_REC_UG_L,HWIN-VAR-050,Total Phosphorus,STORET,00662,Phosphorus total recoverable
+PHOS_TOT_MG_L_P,HWIN-VAR-050,Total Phosphorus,STORET,00665,Phosphorus total as P
+TP,HWIN-VAR-050,Total Phosphorus,STORET,TP,GRQA alias
 PHOS_DIS_MG_L_P,HWIN-VAR-034,Dissolved Inorganic Phosphorus,STORET,00666,Phosphorus dissolved as P
 PHOS_MUD_MG_KG_P,HWIN-VAR-039,Total Particulate Phosphorus,STORET,00668,Phosphorus sediment
 PHOS_DIS_ORTHO_MG_L_P,HWIN-VAR-034,Dissolved Inorganic Phosphorus,STORET,00671,Phosphorus dissolved ortho as P
@@ -361,7 +361,7 @@ STREAM_FLOW_CFS,HWIN-VAR-006,Flow Rate,STORET,00060,Stream flow CFS
 00945,HWIN-VAR-018,Sulfate,STORET,00945,STORET parameter code for Sulfate (need to verify code in matrix)
 00640,HWIN-VAR-008,Nitrate Nitrogen,STORET,00640,STORET parameter code for Total Inorganic Nitrogen mg/L N
 00610,HWIN-VAR-031,Total Ammonia Nitrogen,STORET,00610,STORET parameter code for Ammonia Nitrogen (common code)
-00665,HWIN-VAR-010,Phosphate Phosphorus,STORET,00665,STORET parameter code for Phos-Tot mg/L P
+00665,HWIN-VAR-050,Total Phosphorus,STORET,00665,STORET parameter code for Phos-Tot mg/L P
 00666,HWIN-VAR-034,Dissolved Inorganic Phosphorus,STORET,00666,STORET parameter code for Phos-Dis mg/L P
 00671,HWIN-VAR-034,Dissolved Inorganic Phosphorus,STORET,00671,STORET parameter code for Phos-Dis Ortho mg/L P
 32211,HWIN-VAR-011,Chlorophyll-a,STORET,32211,STORET parameter code for Chlorophyll-a corrected µg/L

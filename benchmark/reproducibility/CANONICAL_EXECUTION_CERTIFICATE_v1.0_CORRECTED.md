@@ -1,3 +1,5 @@
+> **This page describes v1.0, whose results are withdrawn.** For the current benchmark, see the [README](../../README.md) and [what changed in v1.1](../../docs/V1_1_CORRECTIONS.md).
+
 # CANONICAL EXECUTION CERTIFICATE — HWIN-Bench v1.0 (CI CORRECTED)
 
 > **Historical record (2026-08-10).** The R² point estimates and best-model

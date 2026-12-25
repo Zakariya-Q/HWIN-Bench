@@ -1,3 +1,5 @@
+> **This page describes v1.0, whose results are withdrawn.** For the current benchmark, see the [README](../../README.md) and [what changed in v1.1](../../docs/V1_1_CORRECTIONS.md).
+
 # HWIN-Bench v1.0 Official Benchmark Protocol
 
 **Status**: FROZEN — Immutable scientific contract

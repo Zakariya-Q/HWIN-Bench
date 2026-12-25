@@ -1,3 +1,7 @@
+"""v1.0 runner, kept only so the withdrawn v1.0 results can be checked.
+
+Use benchmark/run_benchmark.py for HWIN-Bench v1.1.
+"""
 import argparse
 import os
 import sys

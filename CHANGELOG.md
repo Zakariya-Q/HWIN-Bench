@@ -2,12 +2,33 @@
 
 All notable changes to HWIN-Bench will be documented in this file.
 
-HWIN-Bench **v1.0** is the frozen scientific benchmark/protocol.
-Entries below track **repository maintenance releases** (1.0.x) that do not
-alter the scientific protocol or canonical results.
+Version 1.1.0 is a new scientific version. The 1.0.x entries are maintenance
+releases that did not change the v1.0 results, now withdrawn.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.1.0] - 2026-12-25
+
+New scientific version. **It replaces the v1.0 results, which are withdrawn.**
+Details: `docs/V1_1_CORRECTIONS.md`.
+
+### Fixed
+- Removed 8,288,002 repeated rows: every US Water Quality Portal record had been counted twice.
+- Applied value limits, so impossible readings no longer decide the error scores.
+- Total phosphorus is now `HWIN-VAR-050`. v1.0 labelled it phosphate (`HWIN-VAR-010`).
+- Linear regression now uses scaled features. In v1.0 the solver dropped the seasonal terms.
+- Restored 101,906 total ammonia records missing from the v1.0 file.
+- Corrected the ammonium unit rule (14 g/mol, not 18) and the GRQA article DOI in `dataset.json`.
+
+### Added
+- `benchmark/prepare_grqa.py` builds the benchmark data directly from the official GRQA files.
+- `benchmark/run_benchmark.py` runs each fold once and can resume.
+- `benchmark/make_tables.py` writes every results table from the result files.
+- Tests for each fault, run in CI, and checks on cleaning rules and shared station locations.
+
+### Changed
+- README rewritten. v1.0 documents and results stay in the repository, marked as withdrawn.
 
 ## [1.0.4] - 2026-10-08
 

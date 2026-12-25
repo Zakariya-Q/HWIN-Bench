@@ -1,3 +1,5 @@
+> **This page describes v1.0, whose results are withdrawn.** For the current benchmark, see the [README](../README.md) and [what changed in v1.1](V1_1_CORRECTIONS.md).
+
 # Data Provenance — HWIN-Bench v1.0
 
 Complete provenance chains for all five canonical datasets, from original source through HWIN-Bench representation to benchmark use.

@@ -1,0 +1,21 @@
+{
+  "benchmark_version": "1.1.0",
+  "source": "GRQA v1.4 (doi:10.5281/zenodo.15335450), GRQA_data_v1.4.zip",
+  "max_samples": 200000,
+  "sample_seed": 42,
+  "n_folds": 5,
+  "limits_note": "Values outside [min, max] are excluded before sampling. Upper limits are the ranges already declared in code/validation/cbs_validator.py for v1.0 (temperature converted from K to deg C), so they were not tuned on v1.1 results. The lower temperature limit is the one in the variable ontology. Limits are inclusive.",
+  "variables": {
+    "HWIN-VAR-001": {"grqa_code": "TEMP",  "name": "Water Temperature",       "param_names": ["Water Temperature"], "source_unit": "Deg C", "unit": "deg C",     "min": -2, "max": 40},
+    "HWIN-VAR-002": {"grqa_code": "pH",    "name": "pH",                      "param_names": ["pH"], "source_unit": "pH", "unit": "pH unit",      "min": 0, "max": 14},
+    "HWIN-VAR-003": {"grqa_code": "DO",    "name": "Dissolved Oxygen",        "param_names": ["Dissolved Oxygen"], "source_unit": "mg/l", "unit": "mg/L",       "min": 0, "max": 20},
+    "HWIN-VAR-008": {"grqa_code": "NO3N",  "name": "Nitrate Nitrogen",        "param_names": ["Nitrate Nitrogen"], "source_unit": "mg/l", "unit": "mg/L as N",  "min": 0, "max": 100},
+    "HWIN-VAR-009": {"grqa_code": "NH4N",  "name": "Ammonium Nitrogen",       "param_names": ["Ammonium Nitrogen"], "source_unit": "mg/l", "unit": "mg/L as N",  "min": 0, "max": 50},
+    "HWIN-VAR-014": {"grqa_code": "DOSAT", "name": "DO Percent Saturation",   "param_names": ["Dissolved Oxygen Saturation"], "source_unit": "%", "unit": "%",             "min": 0, "max": 300},
+    "HWIN-VAR-015": {"grqa_code": "TSS",   "name": "Total Suspended Solids",  "param_names": ["Total Suspended Solids"], "source_unit": "mg/l", "unit": "mg/L",       "min": 0, "max": 5000},
+    "HWIN-VAR-028": {"grqa_code": "TN",    "name": "Total Nitrogen",          "param_names": ["Total Nitrogen"], "source_unit": "mg/l", "unit": "mg/L as N",  "min": 0, "max": 100},
+    "HWIN-VAR-031": {"grqa_code": "TAN",   "name": "Total Ammonia Nitrogen",  "param_names": ["Total Ammonia Nitrogen"], "source_unit": "mg/l", "unit": "mg/L as N",  "min": 0, "max": 50},
+    "HWIN-VAR-033": {"grqa_code": "NO2N",  "name": "Nitrite Nitrogen",        "param_names": ["Nitrite Nitrogen"], "source_unit": "mg/l", "unit": "mg/L as N",  "min": 0, "max": 10},
+    "HWIN-VAR-050": {"grqa_code": "TP",    "name": "Total Phosphorus",        "param_names": ["Total Phosphorus", "Total Phosphorous"], "source_unit": "mg/l", "unit": "mg/L as P",  "min": 0, "max": 10}
+  }
+}

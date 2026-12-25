@@ -87,6 +87,7 @@ class CBSValidator:
         'HWIN-VAR-028': (0, 100),            # Total Nitrogen (mg/L as N)
         'HWIN-VAR-031': (0, 50),             # Total Ammonia Nitrogen (mg/L as N)
         'HWIN-VAR-033': (0, 10),             # Nitrite Nitrogen (mg/L as N)
+        'HWIN-VAR-050': (0, 10),             # Total Phosphorus (mg/L as P)
     }
     
     def __init__(self, dataset_path: Path):

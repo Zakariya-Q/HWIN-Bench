@@ -1,9 +1,8 @@
 cff-version: 1.2.0
 message: "If you use HWIN-Bench, please cite it as below."
-title: "HWIN-Bench v1.0: Heterogeneous Water Quality Intelligence Benchmark"
-version: 1.0.4
-doi: "10.5281/zenodo.21877825"
-date-released: 2026-10-08
+title: "HWIN-Bench v1.1: Heterogeneous Water Quality Intelligence Benchmark"
+version: 1.1.0
+date-released: 2026-12-25
 authors:
   - family-names: "HWIN-Bench Consortium"
     given-names: ""
@@ -22,14 +21,13 @@ keywords:
   - "transfer learning"
 preferred-citation:
   type: "software"
-  title: "HWIN-Bench v1.0: Heterogeneous Water Quality Intelligence Benchmark"
+  title: "HWIN-Bench v1.1: Heterogeneous Water Quality Intelligence Benchmark"
   authors:
     - family-names: "HWIN-Bench Consortium"
       given-names: ""
       affiliation: "HWIN-Bench Consortium"
   year: 2026
-  version: "1.0.4"
-  doi: "10.5281/zenodo.21877825"
+  version: "1.1.0"
   url: "https://github.com/Zakariya-Q/HWIN-Bench"
 references:
   - type: "dataset"
