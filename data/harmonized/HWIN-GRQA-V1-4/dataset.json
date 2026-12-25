@@ -2,7 +2,7 @@
   "dataset_id": "HWIN-GRQA-V1-4",
   "version": "1.4.0",
   "title": "Global River Water Quality Archive (GRQA) v1.4 - HWIN-Bench Harmonized Version",
-  "description": "Harmonized version of the Global River Water Quality Archive (GRQA) v1.4, mapped to the HWIN Canonical Variable Ontology (CVO v1.0) and Canonical Benchmark Schema (CBS). Contains 11 canonical water quality variables across ~107,000 stations in 69 countries, spanning 1894-2023.",
+  "description": "WITHDRAWN: describes the v1.0 file, which repeats every Water Quality Portal record. See docs/V1_1_CORRECTIONS.md. Harmonized version of the Global River Water Quality Archive (GRQA) v1.4, mapped to the HWIN Canonical Variable Ontology (CVO v1.0) and Canonical Benchmark Schema (CBS). Contains 11 canonical water quality variables across ~107,000 stations in 69 countries, spanning 1894-2023.",
   "license": "CC-BY-4.0",
   "license_uri": "https://creativecommons.org/licenses/by/4.0/",
   "cv_mapping_id": "HWIN-CVO-v1.0",
@@ -19,9 +19,9 @@
   "related_identifiers": [
     {
       "relation": "isDerivedFrom",
-      "identifier": "10.5194/essd-16-1787-2024",
+      "identifier": "10.5194/essd-13-5483-2021",
       "identifier_type": "DOI",
-      "description": "Original GRQA v1.4 publication"
+      "description": "GRQA article"
     }
   ],
   "spatial_coverage": {

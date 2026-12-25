@@ -9,8 +9,8 @@ HWIN-VAR-005,mS/m,µS/cm,0.001,0.0,1 µS/cm = 0.001 mS/m
 HWIN-VAR-005,S/m,mS/m,0.001,0.0,1 mS/m = 0.001 S/m
 HWIN-VAR-008,mol/m³,mg/L as N,0.0714,0.0,For NO3-N: 1 mg/L as N = 0.0714 mol/m³
 HWIN-VAR-008,mg/L as N,mol/m³,14,0.0,For NO3-N: 1 mol/m³ = 14 mg/L as N
-HWIN-VAR-009,mol/m³,mg/L as N,0.0556,0.0,For NH4-N: 1 mg/L as N = 0.0556 mol/m³
-HWIN-VAR-009,mg/L as N,mol/m³,18,0.0,For NH4-N: 1 mol/m³ = 18 mg/L as N
+HWIN-VAR-009,mol/m³,mg/L as N,0.0714,0.0,For NH4 as N: 1 mg/L as N = 0.0714 mol/m³ (molar mass of N 14 g/mol)
+HWIN-VAR-009,mg/L as N,mol/m³,14,0.0,For NH4 as N: 1 mol/m³ = 14 mg/L as N
 HWIN-VAR-010,mol/m³,mg/L as P,0.0323,0.0,For PO4-P: 1 mg/L as P = 0.0323 mol/m³
 HWIN-VAR-010,mg/L as P,mol/m³,31,0.0,For PO4-P: 1 mol/m³ = 31 mg/L as P
 HWIN-VAR-011,mg/m³,µg/L,0.001,0.0,1 µg/L = 0.001 mg/m³
@@ -62,7 +62,7 @@ HWIN-VAR-005,S/m,S/m,1.0,0.0,Already SI
 HWIN-VAR-005,S/m,µS/cm,0.0001,0.0,With micro symbol
 HWIN-VAR-008,mol/mł,mg/l as N,0.0714,0.0,Lowercase as N
 HWIN-VAR-008,mol/mł,mg/l asNO3,0.0161,0.0,As NO3 (molar mass 62)
-HWIN-VAR-009,mol/mł,mg/l as N,0.0556,0.0,Lowercase as N
+HWIN-VAR-009,mol/mł,mg/l as N,0.0714,0.0,Lowercase as N
 HWIN-VAR-010,mol/mł,mg/l as P,0.0323,0.0,Lowercase as P
 HWIN-VAR-010,mol/mł,mg/l asPO4,0.0105,0.0,As PO4 (molar mass 95)
 HWIN-VAR-011,mg/mł,ug/L,0.001,0.0,Uppercase ug/L

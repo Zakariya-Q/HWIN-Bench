@@ -1,3 +1,5 @@
+> **This page describes v1.0, whose results are withdrawn.** For the current benchmark, see the [README](../README.md) and [what changed in v1.1](V1_1_CORRECTIONS.md).
+
 # CBS Validation Report — HWIN-Bench v1.0.2
 
 **Date**: 2026-10-06

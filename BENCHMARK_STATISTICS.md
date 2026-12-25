@@ -1,3 +1,5 @@
+> **This page describes v1.0, whose results are withdrawn.** For the current benchmark, see the [README](README.md) and [what changed in v1.1](docs/V1_1_CORRECTIONS.md).
+
 # BENCHMARK STATISTICS — HWIN-Bench v1.0 Canonical GRQA Regression Benchmark
 
 **Generated:** 2026-10-08 (canonicalized to Run B + recomputed CIs)

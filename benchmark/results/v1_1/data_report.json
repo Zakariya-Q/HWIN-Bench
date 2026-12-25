@@ -1,0 +1,222 @@
+{
+  "HWIN-VAR-001": {
+    "grqa_code": "TEMP",
+    "name": "Water Temperature",
+    "unit": "deg C",
+    "limits": [
+      -2,
+      40
+    ],
+    "rows_read": 3297130,
+    "repeated_ids_removed": 0,
+    "missing_removed": 0,
+    "outside_limits_removed": 10578,
+    "rows_eligible": 3286552,
+    "largest_value_in_grqa": 99500000.0,
+    "stations_eligible": 93964,
+    "rows_sampled": 200000,
+    "stations_sampled": 40165,
+    "sample_mean": 14.889420559724526,
+    "sample_std": 8.090300055970765
+  },
+  "HWIN-VAR-002": {
+    "grqa_code": "pH",
+    "name": "pH",
+    "unit": "pH unit",
+    "limits": [
+      0,
+      14
+    ],
+    "rows_read": 3165287,
+    "repeated_ids_removed": 0,
+    "missing_removed": 0,
+    "outside_limits_removed": 82,
+    "rows_eligible": 3165205,
+    "largest_value_in_grqa": 7700.0,
+    "stations_eligible": 92448,
+    "rows_sampled": 200000,
+    "stations_sampled": 39750,
+    "sample_mean": 7.582716147611932,
+    "sample_std": 0.7519760237906435
+  },
+  "HWIN-VAR-003": {
+    "grqa_code": "DO",
+    "name": "Dissolved Oxygen",
+    "unit": "mg/L",
+    "limits": [
+      0,
+      20
+    ],
+    "rows_read": 1704160,
+    "repeated_ids_removed": 0,
+    "missing_removed": 0,
+    "outside_limits_removed": 1241,
+    "rows_eligible": 1702919,
+    "largest_value_in_grqa": 44400000.0,
+    "stations_eligible": 58180,
+    "rows_sampled": 200000,
+    "stations_sampled": 33088,
+    "sample_mean": 8.789938493817694,
+    "sample_std": 2.7428935974523134
+  },
+  "HWIN-VAR-008": {
+    "grqa_code": "NO3N",
+    "name": "Nitrate Nitrogen",
+    "unit": "mg/L as N",
+    "limits": [
+      0,
+      100
+    ],
+    "rows_read": 1562883,
+    "repeated_ids_removed": 0,
+    "missing_removed": 0,
+    "outside_limits_removed": 66,
+    "rows_eligible": 1562817,
+    "largest_value_in_grqa": 10400.0,
+    "stations_eligible": 56913,
+    "rows_sampled": 200000,
+    "stations_sampled": 32539,
+    "sample_mean": 1.4655820781263866,
+    "sample_std": 2.4618070615352425
+  },
+  "HWIN-VAR-009": {
+    "grqa_code": "NH4N",
+    "name": "Ammonium Nitrogen",
+    "unit": "mg/L as N",
+    "limits": [
+      0,
+      50
+    ],
+    "rows_read": 999283,
+    "repeated_ids_removed": 0,
+    "missing_removed": 0,
+    "outside_limits_removed": 182,
+    "rows_eligible": 999101,
+    "largest_value_in_grqa": 89252.8771365,
+    "stations_eligible": 24180,
+    "rows_sampled": 200000,
+    "stations_sampled": 19417,
+    "sample_mean": 0.2630569795470477,
+    "sample_std": 1.3635816145284103
+  },
+  "HWIN-VAR-014": {
+    "grqa_code": "DOSAT",
+    "name": "DO Percent Saturation",
+    "unit": "%",
+    "limits": [
+      0,
+      300
+    ],
+    "rows_read": 1089766,
+    "repeated_ids_removed": 0,
+    "missing_removed": 0,
+    "outside_limits_removed": 255,
+    "rows_eligible": 1089511,
+    "largest_value_in_grqa": 4.23e+59,
+    "stations_eligible": 40556,
+    "rows_sampled": 200000,
+    "stations_sampled": 26407,
+    "sample_mean": 89.26891396852409,
+    "sample_std": 23.173033909413302
+  },
+  "HWIN-VAR-015": {
+    "grqa_code": "TSS",
+    "name": "Total Suspended Solids",
+    "unit": "mg/L",
+    "limits": [
+      0,
+      5000
+    ],
+    "rows_read": 974974,
+    "repeated_ids_removed": 0,
+    "missing_removed": 0,
+    "outside_limits_removed": 1906,
+    "rows_eligible": 973068,
+    "largest_value_in_grqa": 1000000000.0,
+    "stations_eligible": 28113,
+    "rows_sampled": 200000,
+    "stations_sampled": 21854,
+    "sample_mean": 70.38373204455732,
+    "sample_std": 260.41654287966537
+  },
+  "HWIN-VAR-028": {
+    "grqa_code": "TN",
+    "name": "Total Nitrogen",
+    "unit": "mg/L as N",
+    "limits": [
+      0,
+      100
+    ],
+    "rows_read": 1184423,
+    "repeated_ids_removed": 0,
+    "missing_removed": 0,
+    "outside_limits_removed": 185,
+    "rows_eligible": 1184238,
+    "largest_value_in_grqa": 19000.0,
+    "stations_eligible": 36604,
+    "rows_sampled": 200000,
+    "stations_sampled": 24841,
+    "sample_mean": 2.730543455096244,
+    "sample_std": 4.766895676598085
+  },
+  "HWIN-VAR-031": {
+    "grqa_code": "TAN",
+    "name": "Total Ammonia Nitrogen",
+    "unit": "mg/L as N",
+    "limits": [
+      0,
+      50
+    ],
+    "rows_read": 717776,
+    "repeated_ids_removed": 0,
+    "missing_removed": 0,
+    "outside_limits_removed": 231,
+    "rows_eligible": 717545,
+    "largest_value_in_grqa": 24000.0,
+    "stations_eligible": 27973,
+    "rows_sampled": 200000,
+    "stations_sampled": 18755,
+    "sample_mean": 0.30602481147952,
+    "sample_std": 1.378714715039916
+  },
+  "HWIN-VAR-033": {
+    "grqa_code": "NO2N",
+    "name": "Nitrite Nitrogen",
+    "unit": "mg/L as N",
+    "limits": [
+      0,
+      10
+    ],
+    "rows_read": 985250,
+    "repeated_ids_removed": 0,
+    "missing_removed": 0,
+    "outside_limits_removed": 495,
+    "rows_eligible": 984755,
+    "largest_value_in_grqa": 2000.0,
+    "stations_eligible": 41030,
+    "rows_sampled": 200000,
+    "stations_sampled": 28321,
+    "sample_mean": 0.04890156181838701,
+    "sample_std": 0.22808204083887798
+  },
+  "HWIN-VAR-050": {
+    "grqa_code": "TP",
+    "name": "Total Phosphorus",
+    "unit": "mg/L as P",
+    "limits": [
+      0,
+      10
+    ],
+    "rows_read": 1983879,
+    "repeated_ids_removed": 0,
+    "missing_removed": 0,
+    "outside_limits_removed": 3564,
+    "rows_eligible": 1980315,
+    "largest_value_in_grqa": 5232.0,
+    "stations_eligible": 52407,
+    "rows_sampled": 200000,
+    "stations_sampled": 30855,
+    "sample_mean": 0.25390860342240945,
+    "sample_std": 0.6615602516954395
+  }
+}
